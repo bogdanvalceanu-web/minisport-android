@@ -1,0 +1,28 @@
+MINISPORT.RO - OBTINERE APK (FARA ANDROID STUDIO)
+
+Am pregatit proiectul pentru compilare automata in GitHub. Nu trebuie sa instalezi programe pe calculator.
+
+PASUL 1
+Deschide https://github.com si autentifica-te. Daca nu ai cont, creeaza unul gratuit.
+
+PASUL 2
+Apasa + (dreapta sus) -> New repository.
+Scrie numele: minisport-android
+Alege Public sau Private, apoi apasa Create repository.
+
+PASUL 3
+In pagina repository-ului apasa "uploading an existing file".
+Dezarhiveaza acest ZIP pe calculator. Intra in folderul MiniSport-Android si incarca TOATE fisierele si folderele din interior, inclusiv folderul ascuns .github.
+Daca nu vezi .github in Windows, activeaza View -> Show -> Hidden items in File Explorer.
+Apasa Commit changes.
+
+PASUL 4
+In repository, intra la Actions. Ar trebui sa porneasca automat "Build MiniSport APK". Daca nu porneste, selecteaza workflow-ul si apasa Run workflow.
+Asteapta sa termine cu bifa verde.
+
+PASUL 5
+Deschide rularea terminata. Jos, la Artifacts, apasa MiniSport-APK. Se descarca un ZIP. Dezarhiveaza-l: inauntru este app-debug.apk.
+Acesta este APK-ul de instalat pe telefoanele Android.
+
+IMPORTANT
+Acesta este un APK de test (debug), potrivit pentru instalare directa si testare. Nu este semnat ca versiune finala de distributie. Inainte sa-l publici pentru toti vizitatorii, trebuie sa testam instalarea pe telefon si comportamentul site-ului in aplicatie.
